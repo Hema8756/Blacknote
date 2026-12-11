@@ -47,9 +47,11 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -220,6 +222,12 @@ fun FloatingBottomBar(
     val currentLastIndex by rememberUpdatedState(tabs.lastIndex)
     val currentOnTabSelected by rememberUpdatedState(onTabSelected)
 
+    // In RTL the row lays tabs out from the right, so index-space offsets
+    // (selectedIndex * step + drag) run physically leftwards: the pill's
+    // translation and the drag delta both flip sign, as in the glass bar.
+    val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val currentIsRtl by rememberUpdatedState(isRtl)
+
     val pillTargetPx = if (tabStepPx > 0f) {
         selectedIndex * tabStepPx + dragOffset
     } else 0f
@@ -276,7 +284,7 @@ fun FloatingBottomBar(
                     .width(with(density) { tabWidthPx.toDp() })
                     .height(with(density) { rowSize.height.toDp() })
                     .graphicsLayer {
-                        translationX = animatedPillOffset
+                        translationX = (if (isRtl) -1f else 1f) * animatedPillOffset
                         // Around its own centre, so the indicator draws out
                         // both ways rather than growing a tail off one edge —
                         // a leading edge that ran ahead of the glyph it is
@@ -322,7 +330,7 @@ fun FloatingBottomBar(
                         onHorizontalDrag = { _, delta ->
                             val step = currentTabStepPx
                             if (step <= 0f) return@detectHorizontalDragGestures
-                            totalDrag += delta
+                            totalDrag += delta * if (currentIsRtl) -1f else 1f
                             val absoluteIndexFloat = (dragStartIndex + totalDrag / step)
                                 .coerceIn(0f, currentLastIndex.toFloat())
                             dragOffset = absoluteIndexFloat * step - currentSelectedIndex * step
