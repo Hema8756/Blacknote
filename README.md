@@ -3,154 +3,116 @@
 <br/>
 <br/>
 
-<img src="Logo.png" alt="BitChord app icon" width="200" />
+<img src="blacknote-logo.png" alt="أيقونة تطبيق Blacknote" width="200" />
 
-# BitChord
+# Blacknote
 
-### Aesthetic YouTube Music Client
-
-<br/>
-
-[![Latest release](https://img.shields.io/github/v/release/kushagrasinghx/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/releases)
-[![License](https://img.shields.io/github/license/kushagrasinghx/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/kushagrasinghx/BitChord/total?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/releases)
-[![Listening now](https://api.bitchord.kushagrasingh.in/api/stats/live/badge.svg)](https://api.bitchord.kushagrasingh.in/api/stats/live)
+### مشغّل YouTube Music بتصميم أنيق مستوحى من Apple Music
 
 <br/>
 
-[**Download**](#download) · [**Features**](#features) · [**Contributing**](#contributing) · [**Support**](#support) · [**Disclaimer**](#disclaimer)
+[![أحدث إصدار](https://img.shields.io/github/v/release/Hema8756/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/Hema8756/BitChord/releases)
+[![الترخيص](https://img.shields.io/github/license/Hema8756/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/Hema8756/BitChord/blob/main/LICENSE)
 
 <br/>
 
-<a href="https://fmhy.net/mobile#youtube-music" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/available/fmhy/cozy.svg" alt="Featured on FMHY" height="55"/></a>
-<a href="https://trendshift.io/repositories/177639?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-177639" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/177639" alt="kushagrasinghx%2FBitChord | Trendshift" width="250" height="55"/></a>
+[**نبذة عن التطبيق**](#نبذة-عن-التطبيق) · [**المميزات**](#المميزات) · [**التحميل والتثبيت**](#التحميل-والتثبيت) · [**البناء من المصدر**](#البناء-من-المصدر) · [**الحقوق والترخيص**](#الحقوق-والترخيص)
 
 </div>
 
 > [!IMPORTANT]
-> BitChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
+> تطبيق Blacknote غير تابع لـ YouTube أو Google بأي شكل من الأشكال، ولا يحظى بدعمهما أو تأييدهما. استخدمه على مسؤوليتك الخاصة.
 
 ---
 
-<div align="center">
+## نبذة عن التطبيق
 
-<img src="Banner.png" alt="BitChord banner" width="100%" />
+**Blacknote** هو مشغّل موسيقى لنظام Android يتيح لك البحث والتصفح والاستماع إلى كل ما هو متاح على YouTube Music، بواجهة زجاجية أنيقة مستوحاة من تصميم Apple Music، وتجربة استماع غنية بالمميزات: صوت عالي الجودة بدون فقدان، كلمات أغاني متزامنة مع الإيقاع، تحميل للاستماع دون اتصال، وتكامل مع حساباتك في Spotify وDiscord وLast.fm.
 
-<h1><a id="features"></a>Features</h1>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-#### Playback
-- **Search, browse and play** anything available on YouTube Music.
-- **Hi-Res lossless audio** — FLAC/ALAC from a configured module source, with YouTube Music as fallback.
-- **Gapless playback with true crossfade**, adjustable 0–12s.
-- **Automix [Beta]** — DJ-style transitions with beat-matching and tempo-stretching.
-- **Offline downloads** — save tracks with embedded metadata.
-- **Local music library** integration.
-- **Background playback** via a proper foreground media session.
-- **Apple-like lyrics animation** — credit to [binimum](https://github.com/binimum/am-lyrics).
-
-#### Connectivity & Accounts
-- **Sign in with your Google account** for personalized content.
-- **Spotify integration** — connect your account to play your playlists and Liked Songs.
-- **Discord Rich Presence** — in-app login, live track/artist/album and progress.
-- **Scrobbling** to Last.fm and ListenBrainz.
-- **Pluggable sources** — add, edit, test and health-check module sources.
-
-    </td>
-    <td width="50%" valign="top">
-
-#### Experience
-- **Animated album canvas** — motion artwork on the now-playing screen.
-- **Word-synced lyrics** — word/syllable-level highlighting from multiple sources.
-- **Lyrics providers** — credit to [lrc.red](https://lrc.red), [BiniLyrics](https://github.com/binimum), [BetterLyrics](https://github.com/better-lyrics/better-lyrics), [LyricsPlus](https://github.com/ibratabian17/YouLyPlus), [SimpMusic](https://github.com/maxrave-dev/SimpMusic), [Unison](https://unison.boidu.dev), [Megalobiz](https://www.megalobiz.com), [KuGou](https://www.kugou.com), [LRCLIB](https://lrclib.net) and [Genius](https://genius.com).
-- **Dynamic, artwork-driven theming** — Material palette extracted from album art.
-- **Frosted-glass UI** — Telegram-style translucent bars via Haze, Material 3 theming.
-
-#### Controls & Tweaks
-- **Per-network audio quality** — separate quality ceilings for Wi-Fi and mobile data.
-- **Playback speed control** (0.5×–2.0×) and **skip silence**.
-- **Sleep timer** — fixed presets or "stop after this track".
-- **System equalizer** integration.
-- **Bit-perfect USB exclusive output** — sends lossless tracks to a USB DAC unchanged, at each track's own rate and bit depth. Thanks to [Mornye](https://github.com/mornyeapp/Mornye) for the reference.
-- **Stats for nerds** — codec, bit depth, sample rate, and more on the now-playing screen.
-
-    </td>
-  </tr>
-</table>
-
-</div>
+التطبيق مبني بلغة Kotlin وباستخدام Material 3، ويركّز على تقديم تجربة استماع سلسة وجميلة دون الحاجة إلى حساب لبدء الاستماع.
 
 ---
 
-<div align="center">
+## المميزات
 
-<h1><a id="download"></a>Download</h1>
+### التشغيل
+- **البحث والتصفح والتشغيل** لكل ما هو متاح على YouTube Music.
+- **صوت عالي الدقة بدون فقدان (Hi-Res Lossless)** بصيغ FLAC/ALAC من مصادر إضافية قابلة للضبط، مع الرجوع إلى YouTube Music عند الحاجة.
+- **تشغيل متصل دون فجوات مع انتقال سلس حقيقي (Crossfade)** قابل للضبط من 0 إلى 12 ثانية.
+- **Automix [تجريبي]** — انتقالات بأسلوب منسّقي الأغاني مع مطابقة الإيقاع وتمديد السرعة.
+- **تحميل دون اتصال** — حفظ المقاطع مع بياناتها الوصفية مدمجة داخل الملف.
+- **مكتبة موسيقى محلية** لتشغيل ملفاتك الموجودة على الجهاز.
+- **تشغيل في الخلفية** عبر جلسة وسائط كاملة في المقدمة.
+- **حركة كلمات بأسلوب Apple** — شكر خاص لـ [binimum](https://github.com/binimum/am-lyrics).
 
-<a href="https://github.com/kushagrasinghx/BitChord/releases" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
+### الاتصال والحسابات
+- **تسجيل الدخول بحساب Google** للحصول على محتوى مخصص لك.
+- **تكامل مع Spotify** — اربط حسابك لتشغيل قوائمك وأغانيك المفضلة.
+- **حالة Discord المباشرة (Rich Presence)** — تسجيل الدخول من داخل التطبيق وعرض المقطع والفنان والألبوم والتقدم مباشرة.
+- **تسجيل الاستماع (Scrobbling)** إلى Last.fm وListenBrainz.
+- **مصادر قابلة للإضافة** — إضافة مصادر وحدات وتعديلها واختبارها وفحص حالتها.
 
-Grab the latest signed APK from the [Releases](https://github.com/kushagrasinghx/BitChord/releases) page. Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
+### التجربة
+- **لوحة ألبوم متحركة** — عمل فني متحرك في شاشة التشغيل الحالية.
+- **كلمات متزامنة مع الكلمات والمقاطع** — تمييز على مستوى الكلمة والمقطع الصوتي من مصادر متعددة.
+- **مزوّدو كلمات** — شكر خاص لـ [lrc.red](https://lrc.red) و[BiniLyrics](https://github.com/binimum) و[BetterLyrics](https://github.com/better-lyrics/better-lyrics) و[LyricsPlus](https://github.com/ibratabian17/YouLyPlus) و[SimpMusic](https://github.com/maxrave-dev/SimpMusic) و[Unison](https://unison.boidu.dev) و[Megalobiz](https://www.megalobiz.com) و[KuGou](https://www.kugou.com) و[LRCLIB](https://lrclib.net) و[Genius](https://genius.com).
+- **ألوان ديناميكية من غلاف الألبوم** — لوحة ألوان Material تُستخرج تلقائيًا من صورة الألبوم.
+- **واجهة زجاجية شفافة (Frosted Glass)** — أشرطة شفافة بأسلوب Telegram باستخدام Haze وMaterial 3.
 
-
-</div>
-
----
-
-<div align="center">
-
-<h1><a id="contributing"></a>Contributing</h1>
-
-We welcome contributions to BitChord! Please review our [Contributing Guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a Pull Request.
-
-[**Contributing Guide**](CONTRIBUTING.md) · [**Code of Conduct**](CODE_OF_CONDUCT.md) · [**Maintainers**](MAINTAINERS.md) · [**Additional Docs**](ADDITIONAL.md)
-
-### Thanks to all contributors ❤
-
-<a href="https://github.com/kushagrasinghx/BitChord/graphs/contributors">
-  <img src="https://raw.githubusercontent.com/kushagrasinghx/BitChord/contributors/contributors.svg" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<h1><a id="support"></a>Support</h1>
-
-BitChord is free and always will be — if it's earned a spot in your rotation, you can chip in here:
-
-<a href="https://ko-fi.com/kushagrasinghx" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/kofi-singular-alt/cozy.svg" alt="Support me on Ko-fi" height="55"/></a>
-<a href="https://paypal.me/kuxhagrasingh" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/paypal-plural/cozy.svg" alt="Support us on PayPal" height="55"/></a>
-
-<br/>
-<img src="upi_support.jpg" alt="UPI Support" width="250" />
-
-</div>
+### التحكم والتخصيص
+- **جودة صوت لكل شبكة** — حدود جودة منفصلة لشبكة Wi-Fi وبيانات الهاتف.
+- **التحكم في سرعة التشغيل** (0.5×–2.0×) و**تخطي الصمت**.
+- **مؤقّت النوم** — إعدادات جاهزة أو إيقاف بعد انتهاء المقطع الحالي.
+- **تكامل مع معادل الصوت (Equalizer)** الخاص بالنظام.
+- **إخراج USB نقي دون تغيير (Bit-Perfect)** — إرسال المقاطع دون فقدان إلى محوّل USB DAC كما هي، بمعدلها وعمقها الأصليين. شكر خاص لـ [Mornye](https://github.com/mornyeapp/Mornye) على المرجع.
+- **إحصائيات للمحترفين** — الترميز وعمق البت ومعدل العينة وغيرها في شاشة التشغيل.
 
 ---
 
-<div align="center">
+## التحميل والتثبيت
 
-<h1><a id="disclaimer"></a>Disclaimer & Legal Notice</h1>
+يمكنك تحميل أحدث نسخة جاهزة من التطبيق (ملف APK) من صفحة [الإصدارات (Releases)](https://github.com/Hema8756/BitChord/releases) على GitHub.
 
-BitChord is an independent, community-driven third-party audio player and client. It is **not** associated with Google LLC, YouTube Music, Deezer, Telegram, or any of their parent companies.
+عند التثبيت من خارج متجر Play، ستحتاج إلى تفعيل خيار «تثبيت التطبيقات غير المعروفة» للتطبيق الذي تستخدمه في التحميل.
 
-* **No Media Hosting:** BitChord does not host, upload, or store copyrighted music files. It operates strictly as an interface to scan local device storage or stream media directly from public, public-facing, or user-authenticated APIs.
-* **Fair Use & API Usage:** This software is created solely for personal research, educational, and fair-use purposes. The user is entirely responsible for ensuring their usage aligns with their local copyright laws and YouTube Terms of Service.
-* **No Ad-Blocking Guarantee:** While BitChord focuses on providing a clean listening environment, it does not guarantee permanent bypasses or modifications to commercial third-party platform conditions.
-* **Copyleft:** BitChord is free software under the GPLv3. The license does not let anyone forbid others from selling or redistributing copies, but any distribution must come with the Corresponding Source under the same license.
-
-</div>
+كما يمكن بناء نسخة تجريبية تلقائيًا عبر GitHub Actions مع كل تحديث على فرع `main`، وتنزيلها من صفحة Actions في المستودع.
 
 ---
 
+## البناء من المصدر
+
+لبناء التطبيق بنفسك تحتاج إلى Android SDK وJDK 17، ثم نفّذ:
+
+```bash
+git clone https://github.com/Hema8756/BitChord.git
+cd BitChord
+./gradlew assembleProdDebug
+```
+
+أو ادفع أي تعديل على فرع `main` وستقوم GitHub Actions ببناء نسخة تجريبية ورفعها كملف جاهز للتنزيل من صفحة Actions.
+
+---
+
+## الحقوق والترخيص
+
 <div align="center">
 
-<h1><a id="license"></a>License</h1>
+**© 2026 FLASH Team. All Rights Reserved**
 
-This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. See the [LICENSE](LICENSE) file for details.
+المطوّر: **ꜱɪʀ ʙᴀʀʜᴏᴜᴍ (إبراهيم)**
+
+[GitHub](https://github.com/Hema8756) · [Instagram](https://www.instagram.com/x9_sung_7x) · [Facebook](https://facebook.com/hema.el.knany)
 
 </div>
+
+تطبيق Blacknote مبني على مشروع [BitChord](https://github.com/kushagrasinghx/BitChord) من تطوير [kushagrasinghx](https://github.com/kushagrasinghx)، ونوجّه له الشكر على عمله الأصلي.
+
+هذا المشروع مرخّص بموجب **رخصة GNU العامة الإصدار الثالث (GPLv3)**. راجع ملف [LICENSE](LICENSE) لمزيد من التفاصيل. تعني الرخصة أن أي توزيع لنسخ من هذا البرنامج — معدّلة كانت أو غير معدّلة — يجب أن يصاحبه الكود المصدري المقابل وبنفس الرخصة.
+
+### إخلاء المسؤولية
+
+تطبيق Blacknote هو مشغّل ومتصفح صوتي مستقل من طرف ثالث، يقوده المجتمع. وهو **غير مرتبط** بـ Google LLC أو YouTube Music أو Deezer أو Telegram أو أي من شركاتها الأم.
+
+- **لا استضافة للوسائط:** لا يستضيف التطبيق أي ملفات موسيقية محمية بحقوق نشر، ولا يرفعها أو يخزّنها. يعمل فقط كواجهة لمسح التخزين المحلي على الجهاز أو البث المباشر من واجهات برمجية عامة أو موثّقة من المستخدم.
+- **الاستخدام العادل وواجهات البرمجة:** صُمّم هذا البرنامج لأغراض البحث الشخصي والتعليم والاستخدام العادل فقط. ويتحمّل المستخدم وحده مسؤولية التأكد من توافق استخدامه مع قوانين حقوق النشر المحلية وشروط خدمة YouTube.
+- **لا ضمان لتجاوز الإعلانات:** رغم تركيز التطبيق على تجربة استماع نظيفة، فإنه لا يضمن تجاوزًا دائمًا أو تعديلًا لشروط منصات الطرف الثالث التجارية.
