@@ -218,7 +218,7 @@ object WatchInstaller {
     private fun openOnWatch(app: Context, nodeId: String) {
         val intent = android.content.Intent(android.content.Intent.ACTION_VIEW)
             .addCategory(android.content.Intent.CATEGORY_BROWSABLE)
-            .setData(Uri.parse("bitchord-wear://${app.packageName}/update"))
+            .setData(Uri.parse("blacknote-wear://${app.packageName}/update"))
         runCatching { RemoteActivityHelper(app).startRemoteActivity(intent, nodeId).get(15, TimeUnit.SECONDS) }
             .onFailure { Log.w(TAG, "couldn't open the watch app: ${it.message}") }
     }
@@ -396,7 +396,7 @@ object WatchInstaller {
                 cert = certFile.inputStream().use { CertificateFactory.getInstance("X.509").generateCertificate(it) }
             } else {
                 val pair = KeyPairGenerator.getInstance("RSA").apply { initialize(2048) }.generateKeyPair()
-                val name = X500Name("CN=BitChord")
+                val name = X500Name("CN=Blacknote")
                 val now = System.currentTimeMillis()
                 val holder = JcaX509v3CertificateBuilder(
                     name,
@@ -415,6 +415,6 @@ object WatchInstaller {
 
         override fun getPrivateKey(): PrivateKey = key
         override fun getCertificate(): Certificate = cert
-        override fun getDeviceName(): String = "BitChord"
+        override fun getDeviceName(): String = "Blacknote"
     }
 }

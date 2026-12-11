@@ -60,7 +60,7 @@
                 <data
                     android:host="${applicationId}"
                     android:path="/update"
-                    android:scheme="bitchord-wear" />
+                    android:scheme="blacknote-wear" />
             </intent-filter>
         </activity>
 
